@@ -1,0 +1,22 @@
+{
+  "name": "multi-prover-system",
+  "version": "1.0.0",
+  "description": "Multi-prover theorem proving system with GPT, Lean, Prover9, and TacticToe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^4.18.2",
+    "openai": "^4.0.0",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  }
+}
